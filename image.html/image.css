@@ -1,0 +1,30 @@
+.container h1{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    align-items: center;
+}
+button{
+    color: white;
+    background-color:red
+    ;
+}
+p{
+    color: white;
+}
+h3{
+    color: white;
+}
+body{
+    background-color: rgb(102, 0, 255);
+}
+h2{
+    color: white;
+}
+h4{
+    color: white;
+}
+ol{
+    color: white;
+}
